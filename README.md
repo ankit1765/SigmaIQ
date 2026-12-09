@@ -1,5 +1,9 @@
 # SigmaIQ
 
+Live Prototype Link: https://housesigma-challenge-ankit-mittal-v2.netlify.app/
+
+# SigmaIQ
+
 SigmaIQ is an AI-powered feature prototype for an Existing Application that transforms user activity into dynamic buyer fingerprints, enabling personalized agent intelligence, reducing friction in the user-to-agent handoff and driving higher user-to-client conversion.
 
 ## The Problem and Solution
