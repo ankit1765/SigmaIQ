@@ -6,6 +6,8 @@ Live Prototype Link: https://housesigma-challenge-ankit-mittal-v2.netlify.app/
 
 SigmaIQ is an AI-powered feature prototype for an Existing Application that transforms user activity into dynamic buyer fingerprints, enabling personalized agent intelligence, reducing friction in the user-to-agent handoff and driving higher user-to-client conversion.
 
+[![OPEN THE PROTOTYPE](https://img.shields.io/badge/OPEN%20THE%20PROTOTYPE-28A3B3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://housesigma-challenge-ankit-mittal-v2.netlify.app/)
+
 ## The Problem and Solution
 
 The Existing Application captures valuable user intent through searches, listing views, saved properties and photo engagement. However, when a user connects with an agent, the onboarding process starts from scratch without context of their preferences and tendencies, creating friction, increasing the risk of drop-off and ultimately creating a bottleneck for revenue growth. SigmaIQ bridges this information gap by transforming user activity into a dynamic, user-specific fingerprint that powers an AI-generated Buyer Report, shared with the agent when a viewing is requested. The report highlights user preferences, budget, urgency, engagement patterns and how the selected property aligns with their search. Agents can also ask follow-up questions through an AI chatbot grounded in the user's fingerprint.
