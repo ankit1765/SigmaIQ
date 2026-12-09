@@ -1,0 +1,10 @@
+# Deployed as its own Netlify site, served from the site root (https://<site-name>.netlify.app).
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

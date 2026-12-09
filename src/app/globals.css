@@ -1,0 +1,161 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --hs-teal: #28a3b3;
+  --hs-teal-dark: #1f8795;
+  --hs-teal-soft: #e8f6f8;
+  --hs-ink: #222222;
+  --hs-muted: #808080;
+  --hs-bg: #ffffff;
+  --hs-line: #e6ecee;
+  --background: var(--hs-bg);
+  --foreground: var(--hs-ink);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  background: #ffffff;
+  color: var(--foreground);
+  font-family: "Helvetica Neue", Helvetica, Arial, "Segoe UI", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.leaflet-container {
+  font: inherit;
+  background: #f2efe9;
+}
+
+.hs-tiles {
+  filter: saturate(0.55) brightness(1.06) contrast(0.92);
+}
+
+.leaflet-control-attribution {
+  font-size: 9px;
+}
+
+.hs-marker {
+  background: transparent;
+  border: 0;
+}
+
+.hs-pin {
+  position: relative;
+  display: flex;
+  height: 20px;
+  width: max-content;
+  min-width: 40px;
+  margin: 0 auto;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+  border-radius: 3px;
+  background: #28a3b3;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+.hs-pin::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-bottom: 0;
+  border-top-color: #28a3b3;
+}
+
+.hs-pin--active {
+  background: #f26b2a;
+}
+
+.hs-pin--active::after {
+  border-top-color: #f26b2a;
+}
+
+.hs-cluster {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 2px solid #fff;
+  background: #f26b2a;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hs-cluster--hover {
+  background: #d4541a;
+}
+
+.hs-cluster--selected {
+  background: #fff;
+  color: #f2a21b;
+  border-color: #f2a21b;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fade-up 0.45s ease both;
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+.live-dot {
+  animation: pulse-soft 1.4s ease-in-out infinite;
+}
+
+.hs-section-title {
+  font-size: 1.35rem;
+  font-weight: 650;
+  color: #222;
+}
+
+.hs-tab-active {
+  color: #28a3b3;
+  border-bottom: 2px solid #28a3b3;
+}
